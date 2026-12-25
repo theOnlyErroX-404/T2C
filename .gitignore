@@ -1,0 +1,13 @@
+# report text and trained models stay private
+*.csv
+*.jsonl
+*.xlsx
+!example/*.xlsx
+*.pdf
+*.joblib
+*.safetensors
+sources/
+models/
+final_model/
+pages/
+.ipynb_checkpoints/
