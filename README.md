@@ -64,7 +64,12 @@ After the test, the final model was trained again with the same recipe on all th
 from company reports. So the final model itself cannot be measured, and these numbers are the best estimate for it.
 
 The new sentences had to pass a rule that was written first: help the weak techniques by at least 1 point, and not lower the average. On the
-validation reports, with the simple model, weak techniques went from 46.4% to 48.2%, and the average from 70.9% to 71.0%. It is a small gain.
+validation reports, with the simple model, weak techniques went from 46.4% to 48.2%, and the average from 70.9% to 71.0%, so they passed.
+
+**It was a close call.** When we repeated the project from zero, notebook 1b found the same sentences again. The weak techniques gained 1.4
+points, but the average lost 0.2 (70.9% to 70.7%), and the same rule said no. So the gain for weak techniques is small, and the average does not
+really change. We kept the model that was already trained with these sentences. If notebook 1b tells you `LEAVE OUT`, that is
+normal: the last training also works without these sentences.
 
 ### On two brand new reports
 
